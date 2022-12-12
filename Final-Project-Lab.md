@@ -16,3 +16,11 @@ EC2 Jumpbox (Public)
 
 EC2 Web (Public)
 ![image](https://user-images.githubusercontent.com/71196761/206936297-e6026023-4c74-4b71-b81f-5c838b7e81a3.png)
+
+Security Groups
+![image](https://user-images.githubusercontent.com/71196761/206937891-83eb3ef7-5c3c-43e4-a253-7daac026ade3.png)
+![image](https://user-images.githubusercontent.com/71196761/206937953-295ee7db-5efe-4df5-a02a-c2472b45770e.png)
+![image](https://user-images.githubusercontent.com/71196761/206938022-3522f0f8-6db7-4382-9583-fab0358a236b.png)
+![image](https://user-images.githubusercontent.com/71196761/206938106-5a2d260f-350f-4249-8def-11a42528c535.png)
+![image](https://user-images.githubusercontent.com/71196761/206938134-13e8c488-dbc7-4ead-8fa4-9d50e80a8ce1.png)
+
