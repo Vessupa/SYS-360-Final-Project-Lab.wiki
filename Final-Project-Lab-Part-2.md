@@ -19,3 +19,6 @@ Web VM Network Packets in Alarm
 MySQL Shutdown Check
 ![image](https://user-images.githubusercontent.com/71196761/207985605-cc9e2a33-6945-44d8-bbb5-7a066f05c88c.png)
 ![image](https://user-images.githubusercontent.com/71196761/207985715-6d2b576d-96eb-4b2d-95a0-7e96cdb972a5.png)
+
+CloudTrail logs in S3 Bucket
+![image](https://user-images.githubusercontent.com/71196761/208225505-bc8b679c-ad51-483c-ab78-c5050030b32e.png)
